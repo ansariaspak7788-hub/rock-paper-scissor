@@ -4,16 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <script src="game.js"></script>
+    <script src="game.js" defer></script>
 </head>
 
 <style>
     body {
         background-color: black;
+        color: aliceblue;
     }
 </style>
 
 <body>
-    
+    <button id="rockBtn">Rock</button>
+    <button id="paperBtn">Paper</button>
+    <button id="scissorsBtn">Scissors</button>
+    <button id="resetBtn" hidden>Play Again</button>
+
+    <div id="computerTxt"></div>
+    <div id="humanTxt"></div>
+    <div id="txt"></div>
+
+    <div id="winScore"></div>
+    <div id="loseScore"></div>
+    <div id="tieScore"></div>
+
+    <div id="finalResult"></div>
 </body>
 </html>
