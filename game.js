@@ -110,6 +110,7 @@ paper.addEventListener("click", () => {
 })
 
 scissors.addEventListener("click", () => {
+    playRound("scissors", getComputerChoice());
     winOrLose();
 })
 
